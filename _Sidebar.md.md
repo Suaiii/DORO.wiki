@@ -1,5 +1,5 @@
 ### 项目导航
 
-* [**项目首页**](Home)
-* [**初步入门**](Installation-Guide)
-* [**深入GIT**](API-Reference)
+
+* [**初步入门**](Quick_start)
+* [**深入GIT**](Furthering_in_GIT)
